@@ -1,0 +1,28 @@
+
+- Keyboards with zone lightings *can* work but the work needed to support them isn't worth it.
+- OpenRGB is the best software for controlling RGB devices. As long as OpenRGB supports it with "Direct Mode", you can use it with Aurora.
+
+
+# Known Supported Brands
+* Devices that have ? in their explanation means current developer doesn't know anything about them.
+If their users exist, please explain how they work in Discord :)
+
+| Brand                                   | Support                                                                                                                                                                              |                                           |
+|-------------------------------------|---------------------|-----------------------------------------|
+| Asus (Aura) | All devices | Needs Asus Aurasync or ArmoryCrate installed. These softwares and the integration is buggy and not recommended|
+| Bloody | Few models | |
+| Clevo | ? | ? |
+| CoolerMaster | ? | |
+| Corsair | All devices | Supported trough iCUE application |
+| Drevo | ? | ? |
+| Ducky | ? | ? |
+| LightFX & Alienware | Specific models | Supported trough community tool alienfx-tools |
+| Logitech | Per-key keyboards, and most other devices | Current GHUB integration is buggy. Using OpenRGB instead is recommended |
+| OMEN | ? | ? |
+| Razer | Model specific (new models are easy to add) | Supported trough a component of Synapse, full Synapse installation is not required |
+| Roccat | ? | ? |
+| PS4 & PS5 Controllers | DS4 and DualSense | Both can be controlled with OpenRGB, but vibrations and Adaptive Trigger don't work. |
+| SteelSeries | ? | ? |
+| Vulcan | ? | ? |
+| Wooting | All devices | Does not need software |
+| YeeLight | Lan enabled devices | Device support is very broken |
