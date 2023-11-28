@@ -12,7 +12,7 @@ If their users exist, please explain how they work in Discord :)
 | Asus (Aura) | All devices | Needs Asus Aurasync or ArmoryCrate installed. These softwares and the integration is buggy and not recommended|
 | Bloody | Few models | |
 | Clevo | ? | ? |
-| CoolerMaster | ? | |
+| CoolerMaster | ? | ? |
 | Corsair | All devices | Supported trough iCUE application |
 | Drevo | ? | ? |
 | Ducky | ? | ? |
