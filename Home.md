@@ -8,9 +8,9 @@
 
 
 <details>
-<summary>
+<summary><b>
 Why "Direct Mode" is needed for OpenRGB support?
-</summary>
+</b></summary>
 Per-key controllable mode other than "Direct Mode" is "Statid Mode". In static mode color data is saved into device memory and these persistent memories are flash memories. Flash memories have a limited write limits before they break.
 While some devices can still work with broken memories, many become unusable.
 </details>
@@ -18,9 +18,9 @@ While some devices can still work with broken memories, many become unusable.
 ***
 
 <details>
-<summary>
+<summary><b>
 Can I use Chroma-Enabled Game integrations with all devices?
-</summary>
+</b></summary>
 Yes, go to "Devices & Wrappers" tab in Aurora settings and install "Chroma" Wrapper. Game integration will work automatically. You may need to enable the integration in-game.
 
 Razer devices will have flickering when this integration is working. To prevent this you need to "Disable Device Control" for Chroma and use OpenRGB
@@ -29,27 +29,27 @@ Razer devices will have flickering when this integration is working. To prevent 
 ***
 
 <details>
-<summary>
+<summary><b>
 My Razer devices are flickering.
-</summary>
+</b></summary>
 See above
 </details>
 
 ***
 
 <details>
-<summary>
+<summary><b>
 How do I disable specific Chroma integrations?
-</summary>
+</b></summary>
 Go to Chroma profile (circle rainbow with a snake in it) and there you can disable specific programs. They have to be opened at least once to appear there.
 </details>
 
 ***
 
 <details>
-<summary>
+<summary><b>
 Can I use Logitech Game integrations with all devices?
-</summary>
+</b></summary>
 Yes, go to "Devices & Wrappers" tab in Aurora settings and install "Lightsync" Wrapper. Game integration will work automatically. You may need to enable the integration in-game.
 Logitech integration won't work with this. You will have to use OpenRGB
 </details>
@@ -57,6 +57,6 @@ Logitech integration won't work with this. You will have to use OpenRGB
 ***
 
 <details>
-<summary>
-</summary>
+<summary><b>
+</b></summary>
 </details>
