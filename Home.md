@@ -66,3 +66,30 @@ Logitech integration won't work with this. You will have to use OpenRGB
 </details>
 
 ***
+
+<details>
+<summary><b>
+Can I use iCUE Game integrations with all devices?
+</b></summary>
+No, but it is planned because it has good game support and doable. No work has been done so far. If you have experience with reverse engineering and want to help, you are welcome to join our discussion in Discord :)
+</details>
+
+***
+
+<details>
+<summary><b>
+Can I use Asus Aura Game integrations with all devices?
+</b></summary>
+No, and it is not planned. Mocking the integration needs programming with COM objects and it is not something current developers can do.
+</details>
+
+***
+
+<details>
+<summary><b>
+Can I use MSI Mystic Light Game integrations with all devices?
+</b></summary>
+No, and it is not planned. Even though Ubisoft seems to support their 3rd party integrations for a long time, current count of supported games and the effects it provides makes it not worth the effort.
+</details>
+
+***
