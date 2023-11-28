@@ -1,6 +1,6 @@
 # Frequently Asked Questions
 
-## Is X Devices supported?
+## Is X Device supported?
 [Supported Devices](https://github.com/Aurora-RGB/Aurora/wiki/Supported-Devices)
 
 ## Why "Direct Mode" is needed for OpenRGB support?
