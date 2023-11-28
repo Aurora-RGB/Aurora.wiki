@@ -3,7 +3,9 @@
 ## Is X Device supported?
 [Supported Devices](https://github.com/Aurora-RGB/Aurora/wiki/Supported-Devices)
 
+
 ***
+
 
 <details>
 <summary>
