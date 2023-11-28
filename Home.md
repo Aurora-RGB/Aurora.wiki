@@ -3,23 +3,49 @@
 ## Is X Device supported?
 [Supported Devices](https://github.com/Aurora-RGB/Aurora/wiki/Supported-Devices)
 
-## Why "Direct Mode" is needed for OpenRGB support?
+
+<details>
+<summary>
+Why "Direct Mode" is needed for OpenRGB support?
+</summary>
+  
 Per-key controllable mode other than "Direct Mode" is "Statid Mode". In static mode color data is saved into device memory and these persistent memories are flash memories. Flash memories have a limited write limits before they break.
 
 While some devices can still work with broken memories, many become unusable.
+</details>
 
-## Can I use Chroma-Enabled Game integrations with all devices?
+<details>
+<summary>
+Can I use Chroma-Enabled Game integrations with all devices?
+</summary>
 Yes, go to "Devices & Wrappers" tab in Aurora settings and install "Chroma" Wrapper. Game integration will work automatically. You may need to enable the integration in-game.
 
 Razer devices will have flickering when this integration is working. To prevent this you need to "Disable Device Control" for Chroma and use OpenRGB
+</details>
 
-## My Razer devices are flickering.
+<details>
+<summary>
+My Razer devices are flickering.
+</summary>
 See above
+</details>
 
-## How do I disable specific Chroma integrations?
+<details>
+<summary>
+How do I disable specific Chroma integrations?
+</summary>
 Go to Chroma profile (circle rainbow with a snake in it) and there you can disable specific programs. They have to be opened at least once to appear there.
+</details>
 
-## Can I use Logitech Game integrations with all devices?
+<details>
+<summary>
+Can I use Logitech Game integrations with all devices?
+</summary>
 Yes, go to "Devices & Wrappers" tab in Aurora settings and install "Lightsync" Wrapper. Game integration will work automatically. You may need to enable the integration in-game.
-
 Logitech integration won't work with this. You will have to use OpenRGB
+</details>
+
+<details>
+<summary>
+</summary>
+</details>
