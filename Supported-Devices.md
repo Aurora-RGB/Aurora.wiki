@@ -11,7 +11,7 @@ If their users exist, please explain how they work in [Discord](https://discord.
 | Brand                                   | Support                                                                                                                                                                              |                                           |
 |-------------------------------------|---------------------|-----------------------------------------|
 | Asus (Aura) | All devices | Needs Asus Aurasync or ArmoryCrate installed. These softwares and the integration is buggy and not recommended|
-| Bloody | Few models | |
+| Bloody | Few models |Supported models are: B810r, B930, W60 Pro, W60 Max, MP-50S and MP-50RS|
 | Clevo | ? | ? |
 | CoolerMaster | ? | ? |
 | Corsair | All devices | Supported trough iCUE application |
