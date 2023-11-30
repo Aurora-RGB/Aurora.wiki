@@ -1,6 +1,6 @@
 
 - Keyboards with zone lightings *can* work but the work needed to support them isn't worth it.
-- OpenRGB is the best software for controlling RGB devices. As long as OpenRGB supports it with "Direct Mode", you can use it with Aurora.
+- OpenRGB is the best software for controlling RGB devices. As long as [OpenRGB support](https://openrgb.org/devices.html)s it with "Direct Mode", you can use it with Aurora.
 
 
 # Known Supported Brands
