@@ -10,6 +10,9 @@ Make the request by [Creating an issue](https://gitlab.com/CalcProgrammer1/OpenR
 
 Also, after reading these documentations you can realize how hard it is to add support for a device. Even though brands or models within specific brands may be similar, different models of the same brand can have different protocols which requires all of the work again.
 
+***
+
+
 # Aurora
 
 ## Bloody
