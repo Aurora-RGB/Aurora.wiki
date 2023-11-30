@@ -1,6 +1,6 @@
 # Frequently Asked Questions
 
-## Is X Device supported?
+## Is X device supported?
 [Supported Devices](https://github.com/Aurora-RGB/Aurora/wiki/Supported-Devices)
 
 ## Can a new device be supported?
