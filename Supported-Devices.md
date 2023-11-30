@@ -21,7 +21,7 @@ If their users exist, please explain how they work in Discord :)
 | OMEN | ? | ? |
 | Razer | Model specific (new models are easy to add) | Supported trough a component of Synapse, full Synapse installation is not required |
 | Roccat | ? | ? |
-| PS4 & PS5 Controllers | DS4 and DualSense | Both can be controlled with OpenRGB, but vibrations and Adaptive Trigger don't work. |
+| PS4 & PS5 Controllers | DS4 and DualSense | Both can be controlled with OpenRGB, but vibrations and Adaptive Trigger won't work. |
 | SteelSeries | ? | ? |
 | Vulcan | ? | ? |
 | Wooting | All devices | Does not need software |
