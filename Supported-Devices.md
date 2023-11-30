@@ -5,7 +5,8 @@
 
 # Known Supported Brands
 * Devices that have ? in their explanation means current developer doesn't know anything about them.
-If their users exist, please explain how they work in Discord :)
+If their users exist, please explain how they work in [Discord](https://discord.gg/YAuBmg9) :)
+* You can also find previous talks about specific models and ask them in [Discord](https://discord.gg/YAuBmg9)
 
 | Brand                                   | Support                                                                                                                                                                              |                                           |
 |-------------------------------------|---------------------|-----------------------------------------|
