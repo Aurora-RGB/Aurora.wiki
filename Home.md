@@ -13,7 +13,7 @@
 <summary><b>
 Can I use Aurora only with games and use my keyboard's own software otherwise?
 </b></summary>
-Yes, right click desktop profile on the left and uncheck "Enabled". Now, Aurora will control your devices only when games profiles are active.
+Yes, right click desktop profile and uncheck "Enabled". Now, Aurora will control your devices only when games profiles are active.
 </details>
 
 ***
