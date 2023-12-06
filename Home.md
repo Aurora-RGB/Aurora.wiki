@@ -11,6 +11,15 @@
 
 <details>
 <summary><b>
+Can I use Aurora only with games and use my keyboard's own software otherwise?
+</b></summary>
+Yes, right click desktop profile on the left and uncheck "Enabled". Now, Aurora will control your devices only when games profiles are active.
+</details>
+
+***
+
+<details>
+<summary><b>
 Do I really have to use OpenRGB instead of GHUB? I want to use custom Macros.
 </b></summary>
 A great workaround is to either manually open the GHUB app so it is showing on your screen and then starting the Logitech device within the Device Manager of Aurora, or if you know how to create startup shortcuts, create a shortcut to auto start the GHUB app so that it'll be open on your desktop before Aurora starts.  As long as the GHUB app is fully open before Aurora starts, Aurora will be able to start the Logitech device within Device Manager on it's own.  This will allow you to have a hands free Aurora start up.  You just need to close the GHUB app after Aurora has fully loaded.
