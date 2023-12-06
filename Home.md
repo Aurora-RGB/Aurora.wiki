@@ -18,8 +18,6 @@ Yes, right click desktop profile and uncheck "Enabled". Now, Aurora will control
 
 ***
 
-## About Device Control
-
 <details>
 <summary><b>
 Do I really have to use OpenRGB instead of GHUB? I want to use custom Macros.
@@ -40,8 +38,6 @@ While some devices can still work with broken memories, many become unusable.
 </details>
 
 ***
-
-## Game Integrations
 
 <details>
 <summary><b>
