@@ -16,7 +16,7 @@ Also, after reading these documentations you can realize how hard it is to add s
 # Aurora
 
 ## Bloody
-**If you want an integration by trying another device's integration there's a risk of bricking your device**
+**If you want an integration by trying another device's protocol, there's a risk of bricking your device**
 
 Bloody devices are reverse engineered by using specific models and those protocols don't work on all devices. If you volunteer to try and risk bricking your device, you can ask to add your device ids in the in the code and we can see if it would work or not.
 
