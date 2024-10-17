@@ -1,4 +1,4 @@
-[Aurora Documentations](https://www.project-aurora.com/Docs/)
+[Aurora Documentation](https://www.project-aurora.com/Docs/)
 
 # Frequently Asked Questions
 
