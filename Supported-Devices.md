@@ -17,7 +17,7 @@ If their users exist, please explain how they work in [Discord](https://discord.
 | Corsair | All devices | Supported trough iCUE application |
 | Drevo | ? | ? |
 | Ducky | ? | ? |
-| LightFX & Alienware | Specific models | Supported trough community tool alienfx-tools |
+| LightFX & Alienware | Specific models | Supported trough community tool alienfx-tools. Laptop keyboards are known to be supported |
 | Logitech | Per-key keyboards, and most other devices | Current GHUB integration is buggy. Using OpenRGB instead is recommended |
 | OMEN | ? | ? |
 | Razer | Model specific (new models are easy to add) | Supported trough a component of Synapse, full Synapse installation is not required |
