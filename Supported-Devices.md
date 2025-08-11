@@ -18,7 +18,7 @@ If their users exist, please explain how they work in [Discord](https://discord.
 | Drevo | ? | ? |
 | Ducky | ? | ? |
 | LightFX & Alienware | Specific models | Supported trough community tool alienfx-tools. Laptop keyboards are known to be supported |
-| Logitech | Per-key keyboards, and most other devices | Current GHUB integration is buggy. Using OpenRGB instead is recommended |
+| Logitech | Per-key keyboards, and most other devices | Current GHUB integration is buggy. Using OpenRGB instead is recommended. Definitely not working devices: G502X (this exact model), PRO X TKL RAPID |
 | OMEN | ? | ? |
 | Razer | Model specific (new models are easy to add) | Supported trough a component of Synapse, full Synapse installation is not required |
 | Roccat | ? | ? |
